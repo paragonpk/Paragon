@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paragon Serviced Apartments | Islamabad</title>
+  <meta name="description" content="Paragon Serviced Apartments offers comfortable, secure and fully furnished stays in Islamabad.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="overlay">
+    <h1>Paragon Serviced Apartments</h1>
+    <p>Comfortable, secure, and thoughtfully furnished stays in Islamabad.</p>
+    <div class="buttons">
+      <a href="https://wa.me/923360786911" class="btn primary">Book Now</a>
+      <a href="#contact" class="btn secondary">Contact Us</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <h2>About Paragon</h2>
+  <p>
+    Paragon Serviced Apartments offers well-maintained, fully furnished apartments designed
+    for guests who value comfort, privacy, and a peaceful environment.
+    <br><br>
+    Each apartment is carefully prepared with attention to cleanliness, modern interiors,
+    and essential amenities to ensure a smooth and comfortable stay.
+  </p>
+</section>
+
+<section class="section dark">
+  <h2>Apartments & Services</h2>
+  <div class="cards">
+    <div class="card">Fully Furnished Apartments</div>
+    <div class="card">Daily, Weekly & Monthly Stays</div>
+    <div class="card">Professionally Managed</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Amenities</h2>
+  <ul class="amenities">
+    <li>High-Speed Wi-Fi</li>
+    <li>Smart Android TV</li>
+    <li>Air Conditioning</li>
+    <li>Equipped Kitchen</li>
+    <li>24/7 Security</li>
+    <li>Elevator Access</li>
+    <li>Secure Parking</li>
+    <li>Peaceful Environment</li>
+  </ul>
+</section>
+
+<section class="section dark">
+  <h2>Why Choose Paragon</h2>
+  <p>
+    Professionally maintained serviced apartments with a focus on cleanliness,
+    security, and a comfortable guest experience.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Location</h2>
+  <p>
+    Conveniently located in Islamabad with easy access to daily essentials,
+    dining options, and key areas of the city.
+  </p>
+</section>
+
+<section id="contact" class="section contact">
+  <h2>Book Your Stay</h2>
+  <p>Get in touch with us directly for availability and bookings.</p>
+  <p><strong>Phone:</strong> +92 336 0786911</p>
+  <p><strong>Email:</strong> Paragonpk.contact@gmail.com</p>
+  <a href="https://wa.me/923360786911" class="btn primary">Book Now</a>
+</section>
+
+<footer>
+  <p>© Paragon Serviced Apartments — Islamabad</p>
+</footer>
+
+</body>
+</html>
